@@ -1,0 +1,291 @@
+[Script Info]
+Title: English (US)
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.29,0:00:25.50,Default,,0,0,0,,Anyone here who is\Nnot following this animation?
+Dialogue: 0,0:00:38.66,0:00:41.04,Default,,0,0,0,,Hello. Is that Mr. Ma?
+Dialogue: 0,0:00:41.04,0:00:44.25,Default,,0,0,0,,Yes, this is Sun speaking.
+Dialogue: 0,0:00:44.25,0:00:47.75,Default,,0,0,0,,Excuse me for calling you at such\Na late hour, and sorry for bothering you.
+Dialogue: 0,0:00:47.75,0:00:48.83,Default,,0,0,0,,You must have heard
+Dialogue: 0,0:00:48.83,0:00:52.62,Default,,0,0,0,,that the spiritual force chain of my\Ncompany ran into some problems recently.
+Dialogue: 0,0:00:52.62,0:00:55.91,Default,,0,0,0,,I need a sum of spiritual energy\Nurgently to save my company.
+Dialogue: 0,0:00:55.91,0:00:58.12,Default,,0,0,0,,We were schoolmates\Nand have been good friends.
+Dialogue: 0,0:00:58.12,0:00:59.79,Default,,0,0,0,,Besides, the sum I need is not too much,
+Dialogue: 0,0:00:59.79,0:01:03.91,Default,,0,0,0,,just around 200 million\Nspiritual energy.
+Dialogue: 0,0:01:03.91,0:01:06.79,Default,,0,0,0,,Your dad can take care of it, madam.
+Dialogue: 0,0:01:06.79,0:01:09.79,Default,,0,0,0,,Why don't you go back to\Nyour room and have a good rest?
+Dialogue: 0,0:01:09.79,0:01:11.29,Default,,0,0,0,,What?
+Dialogue: 0,0:01:11.29,0:01:13.25,Default,,0,0,0,,What do you mean you'll think about it?
+Dialogue: 0,0:01:13.25,0:01:16.29,Default,,0,0,0,,I'm in difficulty now.\NAren't you going to give me a hand?
+Dialogue: 0,0:01:16.29,0:01:20.37,Default,,0,0,0,,Hey, don't hang up.
+Dialogue: 0,0:01:20.37,0:01:22.54,Default,,0,0,0,,Ungrateful bastard.
+Dialogue: 0,0:01:22.54,0:01:25.25,Default,,0,0,0,,I checked in for him\Nwhenever he cut a class.
+Dialogue: 0,0:01:25.25,0:01:27.50,Default,,0,0,0,,Look what he is doing to me now.
+Dialogue: 0,0:01:32.00,0:01:35.29,Default,,0,0,0,,Mr. Sun, sorry to\Nbother you late at night.
+Dialogue: 0,0:01:35.29,0:01:37.37,Default,,0,0,0,,This is a notice from\Nthe Songhai court of law.
+Dialogue: 0,0:01:38.41,0:01:40.33,Default,,0,0,0,,The liquidation will be\Ncarried out tomorrow.
+Dialogue: 0,0:01:40.33,0:01:42.58,Default,,0,0,0,,Please be there on time.
+Dialogue: 0,0:01:59.37,0:02:05.37,Default,,0,0,0,,{\an8}"Adapted from the story of the same\Ntitle by author Ku Xuan from\NChinese Qidian Website of Yuewen Group"\N"The Daily Life of the Immortal King"
+Dialogue: 0,0:03:29.75,0:03:32.45,Default,,0,0,0,,{\an8}"The Daily Life of the Immortal King\NSeason 2"
+Dialogue: 0,0:03:32.66,0:03:36.08,Default,,0,0,0,,{\an8}"Episode Seven:\NThe Worker Bee Spirit in the Sun Family"
+Dialogue: 0,0:03:36.25,0:03:39.58,Default,,0,0,0,,Are you sure this is\NSun Rong's native place?
+Dialogue: 0,0:03:39.58,0:03:42.45,Default,,0,0,0,,Of course, I followed map directions.
+Dialogue: 0,0:03:42.45,0:03:45.29,Default,,0,0,0,,{\an8}"Flower Fruit Water Curtain"
+Dialogue: 0,0:03:42.45,0:03:45.29,Default,,0,0,0,,Do you mean she's\Nmoved back to Mt. Flower Fruit?
+Dialogue: 0,0:03:45.29,0:03:47.00,Default,,0,0,0,,It's such a big mountain.
+Dialogue: 0,0:03:47.00,0:03:49.25,Default,,0,0,0,,How can we find Sister Sun?
+Dialogue: 0,0:03:57.41,0:03:59.79,Default,,0,0,0,,Sorry to have kept you waiting.
+Dialogue: 0,0:04:11.45,0:04:12.50,Default,,0,0,0,,Sister Sun,
+Dialogue: 0,0:04:12.50,0:04:15.04,Default,,0,0,0,,we know your family\Nfailed in doom breaking,
+Dialogue: 0,0:04:15.04,0:04:18.04,Default,,0,0,0,,but that doesn't mean you have\Nto go back to the stone age.
+Dialogue: 0,0:04:18.83,0:04:22.41,Default,,0,0,0,,What else can we do?\NWe have mortgaged everything else.
+Dialogue: 0,0:04:22.41,0:04:24.33,Default,,0,0,0,,This ancestral property\Nis all that's left.
+Dialogue: 0,0:04:24.33,0:04:26.08,Default,,0,0,0,,Why did this happen all of a sudden?
+Dialogue: 0,0:04:26.08,0:04:27.58,Default,,0,0,0,,The Flower Fruit Water Curtain Group
+Dialogue: 0,0:04:27.58,0:04:30.00,Default,,0,0,0,,is a pharmaceutical company\Nfocusing on magic pills.
+Dialogue: 0,0:04:30.00,0:04:32.66,Default,,0,0,0,,The drop of the total value\Nof the world's spiritual energy
+Dialogue: 0,0:04:32.66,0:04:36.58,Default,,0,0,0,,brought about poor\Nimmortal herb harvest, so...
+Dialogue: 0,0:04:37.54,0:04:39.50,Default,,0,0,0,,Don't worry, Rongrong.
+Dialogue: 0,0:04:39.50,0:04:44.50,Default,,0,0,0,,Remember that our Sun family thrived\Nin this small place in the first place.
+Dialogue: 0,0:04:44.50,0:04:48.04,Default,,0,0,0,,Our company is just the\Nmover of the spiritual vein.
+Dialogue: 0,0:04:48.04,0:04:50.25,Default,,0,0,0,,This is nothing but coming\Nback to the starting point.
+Dialogue: 0,0:04:50.25,0:04:52.58,Default,,0,0,0,,The herbs may be gone,\Nbut we can plant more.
+Dialogue: 0,0:04:52.58,0:04:54.37,Default,,0,0,0,,We may be short of money,\Nbut we can make more.
+Dialogue: 0,0:04:54.37,0:04:57.75,Default,,0,0,0,,If we keep on working hard\Ngeneration after generation,
+Dialogue: 0,0:04:57.75,0:05:00.62,Default,,0,0,0,,the Sun family will rise again someday.
+Dialogue: 0,0:05:00.62,0:05:04.04,Default,,0,0,0,,Is this the hardworking\Nworker bee spirit?
+Dialogue: 0,0:05:04.04,0:05:07.04,Default,,0,0,0,,Worker bee spirit.\NI like the expression.
+Dialogue: 0,0:05:07.04,0:05:09.04,Default,,0,0,0,,To the worker bee spirit.
+Dialogue: 0,0:05:09.04,0:05:11.50,Default,,0,0,0,,Cheers.
+Dialogue: 0,0:05:12.37,0:05:14.66,Default,,0,0,0,,The Sun family is down.
+Dialogue: 0,0:05:14.66,0:05:16.62,Default,,0,0,0,,The two families have been fighting\Nfor over one thousand years,
+Dialogue: 0,0:05:16.62,0:05:18.91,Default,,0,0,0,,and finally, our Tang\Nfamily has the last laugh.
+Dialogue: 0,0:05:20.66,0:05:23.16,Default,,0,0,0,,Thanks to Uncle Richman\Nfor operating the stocks
+Dialogue: 0,0:05:23.16,0:05:25.33,Default,,0,0,0,,and helping us short sell the\NFlower Fruit Water Curtain Group.
+Dialogue: 0,0:05:27.25,0:05:30.83,Default,,0,0,0,,It was nothing but a\Ngame of spiritual capitals.
+Dialogue: 0,0:05:30.83,0:05:33.12,Default,,0,0,0,,The total value of the world's\Nspiritual energy is at a low level,
+Dialogue: 0,0:05:33.12,0:05:35.12,Default,,0,0,0,,but the price of their stocks\Nwas unreasonably high.
+Dialogue: 0,0:05:35.12,0:05:37.75,Default,,0,0,0,,If I spread some negative information
+Dialogue: 0,0:05:37.75,0:05:41.70,Default,,0,0,0,,and dumped the great number of\Nshares I had stealthily bought earlier,
+Dialogue: 0,0:05:41.70,0:05:46.25,Default,,0,0,0,,all the other major shareholders would\Ndefinitely jump off board to survive.
+Dialogue: 0,0:05:46.25,0:05:48.04,Default,,0,0,0,,But remember,
+Dialogue: 0,0:05:48.04,0:05:51.29,Default,,0,0,0,,the spiritual vein of\NMt. Flower Fruit is still there.
+Dialogue: 0,0:05:51.29,0:05:53.33,Default,,0,0,0,,We must continue our scheme as planed
+Dialogue: 0,0:05:53.33,0:05:58.00,Default,,0,0,0,,in order to eliminate the\NSun family once and for all.
+Dialogue: 0,0:05:58.00,0:06:00.08,Default,,0,0,0,,Thank you for your advice, Uncle Richman.
+Dialogue: 0,0:06:00.08,0:06:05.12,Default,,0,0,0,,May I know why you are offering\Nthis great help to the Tang family?
+Dialogue: 0,0:06:05.12,0:06:09.37,Default,,0,0,0,,Because I need the spiritual energy.
+Dialogue: 0,0:06:10.75,0:06:12.16,Default,,0,0,0,,Back then,
+Dialogue: 0,0:06:12.16,0:06:14.70,Default,,0,0,0,,the Flower Fruit Water Curtain Group\Nwas the biggest enterprise in Huaxiu.
+Dialogue: 0,0:06:14.70,0:06:17.08,Default,,0,0,0,,It had tens of thousands of employees,
+Dialogue: 0,0:06:17.08,0:06:19.83,Default,,0,0,0,,and was the center of national attention.
+Dialogue: 0,0:06:23.87,0:06:25.66,Default,,0,0,0,,What are you thinking of?
+Dialogue: 0,0:06:25.66,0:06:27.00,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:06:27.00,0:06:28.45,Default,,0,0,0,,look at this.
+Dialogue: 0,0:06:29.45,0:06:31.62,Default,,0,0,0,,What clear spiritual spring water.
+Dialogue: 0,0:06:31.62,0:06:35.37,Default,,0,0,0,,Actually, this is the curtain\Nof the Water Curtain Cave.
+Dialogue: 0,0:06:35.37,0:06:38.04,Default,,0,0,0,,There used to be a waterfall\Nhanging at the cave entrance.
+Dialogue: 0,0:06:38.04,0:06:41.37,Default,,0,0,0,,but now there is just this\Ntiny amount of water left.
+Dialogue: 0,0:06:41.37,0:06:44.12,Default,,0,0,0,,When the pool down there dries out,
+Dialogue: 0,0:06:44.12,0:06:47.58,Default,,0,0,0,,the spiritual vein of\NMt. Flower Fruit will be cut off, too.
+Dialogue: 0,0:06:47.58,0:06:48.41,Default,,0,0,0,,We can help you.
+Dialogue: 0,0:06:48.41,0:06:50.91,Default,,0,0,0,,Thank you for your\Nkindness, Brother Wang.
+Dialogue: 0,0:06:50.91,0:06:52.91,Default,,0,0,0,,The Sun family may\Nhave lost everything,
+Dialogue: 0,0:06:52.91,0:06:55.45,Default,,0,0,0,,but we still have\Nour worker bee spirit.
+Dialogue: 0,0:06:55.45,0:06:56.70,Default,,0,0,0,,From now on,
+Dialogue: 0,0:06:56.70,0:06:58.04,Default,,0,0,0,,I will depend on myself.
+Dialogue: 0,0:07:01.25,0:07:02.87,Default,,0,0,0,,Time to go, Wang Ling.
+Dialogue: 0,0:07:04.91,0:07:06.54,Default,,0,0,0,,How are we going back?
+Dialogue: 0,0:07:06.54,0:07:08.37,Default,,0,0,0,,By the light rail or taxi?
+Dialogue: 0,0:07:09.66,0:07:10.70,Default,,0,0,0,,What's the matter with you?
+Dialogue: 0,0:07:10.70,0:07:11.83,Default,,0,0,0,,Don't you watch\Nthe road when driving?
+Dialogue: 0,0:07:11.83,0:07:14.12,Default,,0,0,0,,Are all drivers so bad nowadays?\NDamn it.
+Dialogue: 0,0:07:20.79,0:07:23.83,Default,,0,0,0,,I had thought Sister Sun would be\Ndepressed because of the bankruptcy.
+Dialogue: 0,0:07:23.83,0:07:26.04,Default,,0,0,0,,Seeing her family's worker bee spirit,
+Dialogue: 0,0:07:26.04,0:07:27.95,Default,,0,0,0,,you have nothing to worry about.
+Dialogue: 0,0:07:27.95,0:07:29.95,Default,,0,0,0,,A lean camel is bigger than a horse.
+Dialogue: 0,0:07:29.95,0:07:31.95,Default,,0,0,0,,Her family may be bankrupt,\Nbut they still have this magic mountain.
+Dialogue: 0,0:07:31.95,0:07:34.20,Default,,0,0,0,,We now bring you breaking news.
+Dialogue: 0,0:07:34.20,0:07:35.58,Default,,0,0,0,,A moment ago,\NTang's Finance announced
+Dialogue: 0,0:07:35.58,0:07:37.87,Default,,0,0,0,,that it would take over the\NFlower Fruit Water Curtain Group
+Dialogue: 0,0:07:37.87,0:07:39.83,Default,,0,0,0,,at a cost of 140 billion spiritual energy.
+Dialogue: 0,0:07:39.83,0:07:41.33,Default,,0,0,0,,The takeover ceremony\Nwill be held tomorrow
+Dialogue: 0,0:07:41.33,0:07:43.54,Default,,0,0,0,,at the Water Curtain Cave\Nof Mt. Flower Fruit.
+Dialogue: 0,0:07:43.54,0:07:45.16,Default,,0,0,0,,The heirs to both companies
+Dialogue: 0,0:07:45.16,0:07:48.29,Default,,0,0,0,,will sign a bloodborne agreement\Nat the takeover ceremony.
+Dialogue: 0,0:07:48.29,0:07:51.54,Default,,0,0,0,,Sun Rong will sign a bloodborne\Nagreement with that Tang Birdie 2?
+Dialogue: 0,0:07:51.54,0:07:52.95,Default,,0,0,0,,We just came back from her place.
+Dialogue: 0,0:07:52.95,0:07:54.58,Default,,0,0,0,,How could this have\Nhappened so abruptly?
+Dialogue: 0,0:07:54.58,0:07:57.41,Default,,0,0,0,,The number you are\Ncalling is out of service.
+Dialogue: 0,0:07:57.41,0:08:00.12,Default,,0,0,0,,I can't get through to her.\NThere must be something wrong.
+Dialogue: 0,0:08:00.12,0:08:01.54,Default,,0,0,0,,Let's go back and ask about it.
+Dialogue: 0,0:08:01.54,0:08:04.70,Default,,0,0,0,,Do you remember the limo\Nwhen we were leaving?
+Dialogue: 0,0:08:04.70,0:08:07.16,Default,,0,0,0,,Of course. It was going\Nvery fast on a country road
+Dialogue: 0,0:08:07.16,0:08:09.04,Default,,0,0,0,,and almost hit me.
+Dialogue: 0,0:08:09.04,0:08:12.50,Default,,0,0,0,,{\an8}"TANG"\N"Tang's Finance"
+Dialogue: 0,0:08:09.04,0:08:12.50,Default,,0,0,0,,There was this sign on the limo.
+Dialogue: 0,0:08:12.50,0:08:14.16,Default,,0,0,0,,{\an8}"TANG"\N"Tang's Finance"
+Dialogue: 0,0:08:12.50,0:08:14.16,Default,,0,0,0,,Tang's Finance.
+Dialogue: 0,0:08:14.16,0:08:16.08,Default,,0,0,0,,It belonged to Tang Birdie 2's family.
+Dialogue: 0,0:08:16.08,0:08:18.87,Default,,0,0,0,,Sun Rong must have been\Nforced to agree to sign this.
+Dialogue: 0,0:08:18.87,0:08:20.75,Default,,0,0,0,,What shall we do now?
+Dialogue: 0,0:08:20.75,0:08:24.41,Default,,0,0,0,,Set off to Mt. Flower Fruit.
+Dialogue: 0,0:08:24.41,0:08:26.75,Default,,0,0,0,,{\an8}"Flower Fruit Water Curtain"
+Dialogue: 0,0:08:26.75,0:08:27.83,Default,,0,0,0,,{\an8}"Tang's Finance"\N"Flower Fruit Water Curtain"
+Dialogue: 0,0:08:27.83,0:08:29.37,Default,,0,0,0,,{\an8}"Tang's Finance"\N"Flower Fruit Water Curtain"
+Dialogue: 0,0:08:27.83,0:08:29.37,Default,,0,0,0,,This way, please.
+Dialogue: 0,0:08:32.12,0:08:36.62,Default,,0,0,0,,What a blessed Flower Fruit place\Nand a scenic Water Curtain Cave.
+Dialogue: 0,0:08:36.62,0:08:38.29,Default,,0,0,0,,It's a pity that you used such\Na nourishing spiritual vein
+Dialogue: 0,0:08:38.29,0:08:41.58,Default,,0,0,0,,to grow primitive immortal herbs.
+Dialogue: 0,0:08:41.58,0:08:43.29,Default,,0,0,0,,Level these woods.
+Dialogue: 0,0:08:43.29,0:08:44.66,Default,,0,0,0,,Plant chives instead.
+Dialogue: 0,0:08:44.66,0:08:45.66,Default,,0,0,0,,No, you can't do that.
+Dialogue: 0,0:08:45.66,0:08:48.91,Default,,0,0,0,,There are herbs of hundreds,\Neven thousands of years old.
+Dialogue: 0,0:08:48.91,0:08:52.83,Default,,0,0,0,,That is why your Flower Fruit Water\NCurtain Group has gone bankrupt.
+Dialogue: 0,0:08:52.83,0:08:55.58,Default,,0,0,0,,It takes natural immortal herbs\Na hundred years to mature.
+Dialogue: 0,0:08:55.58,0:08:58.91,Default,,0,0,0,,Chives, however, grow all year round, and\Ncan be harvested five or six times a year.
+Dialogue: 0,0:08:58.91,0:09:01.95,Default,,0,0,0,,With proper care, each harvest\Nproduces more than the one before it.
+Dialogue: 0,0:09:01.95,0:09:06.45,Default,,0,0,0,,B-But it will exhaust the aura\Nof the spiritual vein in the end.
+Dialogue: 0,0:09:06.45,0:09:08.37,Default,,0,0,0,,Do you care about what the chives think?
+Dialogue: 0,0:09:15.91,0:09:17.20,Default,,0,0,0,,Here they come.
+Dialogue: 0,0:09:30.66,0:09:34.70,Default,,0,0,0,,Are you here for Miss\NSun's signing ceremony?
+Dialogue: 0,0:09:34.70,0:09:36.87,Default,,0,0,0,,I suggest you be nice and\Nmove your ass out of the way.
+Dialogue: 0,0:09:36.87,0:09:39.08,Default,,0,0,0,,Weren't you beaten badly enough\Nat the sword competition?
+Dialogue: 0,0:09:40.95,0:09:44.58,Default,,0,0,0,,I don't know whether you\Ncheated or used other means
+Dialogue: 0,0:09:44.58,0:09:46.87,Default,,0,0,0,,to drive me out of\Nthe competition field.
+Dialogue: 0,0:09:46.87,0:09:48.41,Default,,0,0,0,,Today,
+Dialogue: 0,0:09:48.41,0:09:50.75,Default,,0,0,0,,I must take my revenge.
+Dialogue: 0,0:09:55.66,0:10:00.08,Default,,0,0,0,,First, I'd like to thank you\Nall for coming here today.
+Dialogue: 0,0:10:00.08,0:10:01.29,Default,,0,0,0,,As you all know,
+Dialogue: 0,0:10:01.29,0:10:05.04,Default,,0,0,0,,the Sun and Tang families have had\Ngrudges for over a thousand years.
+Dialogue: 0,0:10:05.04,0:10:08.79,Default,,0,0,0,,But today, all those\Ngrudges will be history.
+Dialogue: 0,0:10:08.79,0:10:12.54,Default,,0,0,0,,Tang's Enterprise will take over\Nthe Flower Fruit Water Curtain Group.
+Dialogue: 0,0:10:12.54,0:10:17.04,Default,,0,0,0,,My humble son and the daughter of the Sun\Nfamily will sign a bloodborne agreement.
+Dialogue: 0,0:10:17.04,0:10:18.91,Default,,0,0,0,,We have double happiness today,
+Dialogue: 0,0:10:18.91,0:10:20.54,Default,,0,0,0,,so, I invite all of you\Nto join me in a toast
+Dialogue: 0,0:10:20.54,0:10:22.87,Default,,0,0,0,,to celebrate this joyful moment.
+Dialogue: 0,0:10:22.87,0:10:24.08,Default,,0,0,0,,Cheers.
+Dialogue: 0,0:10:59.87,0:11:01.62,Default,,0,0,0,,Wait a minute. Something is not right.
+Dialogue: 0,0:11:01.62,0:11:03.83,Default,,0,0,0,,One of them is missing.
+Dialogue: 0,0:11:03.83,0:11:04.91,Default,,0,0,0,,Where is the value 5?
+Dialogue: 0,0:11:09.08,0:11:10.29,Default,,0,0,0,,Brother Wang,
+Dialogue: 0,0:11:10.29,0:11:12.66,Default,,0,0,0,,we'll leave Sister Sun to you.
+Dialogue: 0,0:11:12.66,0:11:16.45,Default,,0,0,0,,Now let's invite the two\Nparties to sign the agreement.
+Dialogue: 0,0:11:23.37,0:11:24.87,Default,,0,0,0,,{\an8}"Party A:\NParty B: Tang Jingze"
+Dialogue: 0,0:11:25.83,0:11:29.29,Default,,0,0,0,,Your turn, Miss Sun.
+Dialogue: 0,0:11:36.95,0:11:40.00,Default,,0,0,0,,Come on, Miss Sun. Sign it.
+Dialogue: 0,0:11:47.04,0:11:48.08,Default,,0,0,0,,Brother Wang.
+Dialogue: 0,0:11:50.54,0:11:51.95,Default,,0,0,0,,Go after her.
+Dialogue: 0,0:11:52.83,0:11:54.54,Default,,0,0,0,,Brother Wang.
+Dialogue: 0,0:11:54.54,0:11:55.66,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:11:55.66,0:11:57.33,Default,,0,0,0,,I'll get you out of here.
+Dialogue: 0,0:12:09.70,0:12:11.37,Default,,0,0,0,,Wang Ling, we won.
+Dialogue: 0,0:12:11.37,0:12:12.25,Default,,0,0,0,,Sun Rong!
+Dialogue: 0,0:12:14.29,0:12:17.75,Default,,0,0,0,,Have you forgotten what\Nyou promised yesterday?
+Dialogue: 0,0:12:17.75,0:12:19.33,Default,,0,0,0,,I'm sorry, Brother Wang.
+Dialogue: 0,0:12:20.83,0:12:22.66,Default,,0,0,0,,It's out of my own will.
+Dialogue: 0,0:12:24.29,0:12:26.41,Default,,0,0,0,,Sun Rong, don't talk bull shit.
+Dialogue: 0,0:12:26.41,0:12:29.00,Default,,0,0,0,,I don't believe signing that bloodborne\Nagreement is out of your own free will.
+Dialogue: 0,0:12:29.00,0:12:31.50,Default,,0,0,0,,Yesterday, right after you left...
+Dialogue: 0,0:12:33.25,0:12:34.50,Default,,0,0,0,,Mr. Sun,
+Dialogue: 0,0:12:34.50,0:12:36.20,Default,,0,0,0,,I heard the Flower Fruit\NWater Curtain Group
+Dialogue: 0,0:12:36.20,0:12:39.00,Default,,0,0,0,,was not doing very good\Nbusiness these days.
+Dialogue: 0,0:12:39.00,0:12:41.66,Default,,0,0,0,,Are you here to humiliate us?
+Dialogue: 0,0:12:42.91,0:12:44.08,Default,,0,0,0,,No, no, no.
+Dialogue: 0,0:12:44.08,0:12:45.62,Default,,0,0,0,,On the contrary,
+Dialogue: 0,0:12:45.62,0:12:50.45,Default,,0,0,0,,my Tang's Enterprise is willing to invest\Nin your Flower Fruit Water Curtain Group.
+Dialogue: 0,0:12:50.45,0:12:53.00,Default,,0,0,0,,Go straight to the point, Mr. Tang.
+Dialogue: 0,0:12:53.00,0:12:54.50,Default,,0,0,0,,At what cost?
+Dialogue: 0,0:12:54.50,0:12:56.04,Default,,0,0,0,,Simple.
+Dialogue: 0,0:12:56.04,0:13:01.00,Default,,0,0,0,,Your daughter and my son\NJingze sign a bloodborne agreement.
+Dialogue: 0,0:13:01.00,0:13:02.50,Default,,0,0,0,,No way.
+Dialogue: 0,0:13:02.50,0:13:05.50,Default,,0,0,0,,We would rather farm\Nthe land here all life long
+Dialogue: 0,0:13:05.50,0:13:07.95,Default,,0,0,0,,than bow to your Tang family.
+Dialogue: 0,0:13:07.95,0:13:09.62,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:13:09.62,0:13:12.83,Default,,0,0,0,,Let me know the details\Nof your proposal.
+Dialogue: 0,0:13:12.83,0:13:14.91,Default,,0,0,0,,Rongrong, think about it.
+Dialogue: 0,0:13:14.91,0:13:16.33,Default,,0,0,0,,Even though we work\Nas hard as worker bees,
+Dialogue: 0,0:13:16.33,0:13:17.54,Default,,0,0,0,,it will still take hundreds of years
+Dialogue: 0,0:13:17.54,0:13:20.50,Default,,0,0,0,,for the Flower Fruit Water Curtain\NGroup to recover its business.
+Dialogue: 0,0:13:20.50,0:13:23.54,Default,,0,0,0,,To make matters worse,\Nthe water curtain is drying out.
+Dialogue: 0,0:13:23.54,0:13:26.79,Default,,0,0,0,,Mt. Flower Fruit has no future.
+Dialogue: 0,0:13:26.79,0:13:28.62,Default,,0,0,0,,But, Father,
+Dialogue: 0,0:13:28.62,0:13:31.16,Default,,0,0,0,,my future is for me to decide.
+Dialogue: 0,0:13:31.16,0:13:33.70,Default,,0,0,0,,What about the worker\Nbee spirit in our family?
+Dialogue: 0,0:13:33.70,0:13:36.66,Default,,0,0,0,,The Sun family must take care of\Nmore people than just the three of us.
+Dialogue: 0,0:13:36.66,0:13:39.75,Default,,0,0,0,,The Flower Fruit Water Curtain Group\Nhas tens of thousands of employees.
+Dialogue: 0,0:13:39.75,0:13:42.62,Default,,0,0,0,,Every one of them has his own family.
+Dialogue: 0,0:13:42.62,0:13:43.91,Default,,0,0,0,,Have you ever thought about it?
+Dialogue: 0,0:13:43.91,0:13:44.95,Default,,0,0,0,,If the Sun family goes down,
+Dialogue: 0,0:13:44.95,0:13:48.33,Default,,0,0,0,,your Uncle Sun and his wife,\Nwhat will happen to them?
+Dialogue: 0,0:13:48.33,0:13:50.83,Default,,0,0,0,,After what happened yesterday,\NI became aware that
+Dialogue: 0,0:13:50.83,0:13:53.12,Default,,0,0,0,,as the heir to the Sun family,
+Dialogue: 0,0:13:53.12,0:13:56.08,Default,,0,0,0,,I must not only enjoy\Nmy status as its daughter.
+Dialogue: 0,0:13:56.08,0:14:00.08,Default,,0,0,0,,I must also fulfill my\Nobligations as an heir.
+Dialogue: 0,0:14:00.08,0:14:01.62,Default,,0,0,0,,If sacrificing myself
+Dialogue: 0,0:14:01.62,0:14:04.25,Default,,0,0,0,,can get the happiness of\Nthe whole family in return,
+Dialogue: 0,0:14:04.25,0:14:07.25,Default,,0,0,0,,then that's the route I'll take.
+Dialogue: 0,0:14:07.25,0:14:08.91,Default,,0,0,0,,Madam.
+Dialogue: 0,0:14:08.91,0:14:10.41,Default,,0,0,0,,Sorry,
+Dialogue: 0,0:14:10.41,0:14:13.58,Default,,0,0,0,,Wang Ling and everyone.
+Dialogue: 0,0:14:16.45,0:14:18.41,Default,,0,0,0,,Which faction are you from?
+Dialogue: 0,0:14:18.41,0:14:20.79,Default,,0,0,0,,I'll call the police if you don't leave.
+Dialogue: 0,0:14:20.79,0:14:23.33,Default,,0,0,0,,Just the few of you inferiors
+Dialogue: 0,0:14:23.33,0:14:25.54,Default,,0,0,0,,and you want to\Nfight the Tang family.
+Dialogue: 0,0:14:25.54,0:14:28.83,Default,,0,0,0,,Being wealthy doesn't mean\Nyou can do whatever you want.
+Dialogue: 0,0:14:28.83,0:14:32.45,Default,,0,0,0,,Sorry. Being wealthy does\Nmean I can do whatever I want.
+Dialogue: 0,0:14:56.95,0:14:58.50,Default,,0,0,0,,What are you doing, Brother Wang?
+Dialogue: 0,0:15:11.66,0:15:13.54,Default,,0,0,0,,What is that?
+Dialogue: 0,0:15:13.54,0:15:16.54,Default,,0,0,0,,Isn't it... a starworm?
+Dialogue: 0,0:15:16.54,0:15:17.87,Default,,0,0,0,,What is a starworm?
+Dialogue: 0,0:15:17.87,0:15:19.54,Default,,0,0,0,,It's a fearful subterranean\Nancient demon
+Dialogue: 0,0:15:19.54,0:15:21.62,Default,,0,0,0,,that sucks earth's spiritual vein.
+Dialogue: 0,0:15:21.62,0:15:25.37,Default,,0,0,0,,Is this the cause of the exhaustion\Nof Mt. Flower Fruit's spiritual vein?
+Dialogue: 0,0:15:30.16,0:15:32.75,Default,,0,0,0,,They found out about it.
+Dialogue: 0,0:15:32.75,0:15:34.75,Default,,0,0,0,,But it's too late.
+Dialogue: 0,0:15:34.75,0:15:38.91,Default,,0,0,0,,The starworm has sucked all\Nthe spiritual vein of Mt. Flower Fruit.
+Dialogue: 0,0:15:38.91,0:15:42.04,Default,,0,0,0,,I have transferred\Nthe spiritual capital to...
+Dialogue: 0,0:15:42.04,0:15:43.00,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:15:43.00,0:15:44.45,Default,,0,0,0,,Why is the spiritual\Nenergy flowing back?
+Dialogue: 0,0:15:46.70,0:15:48.45,Default,,0,0,0,,The Sun family may\Nhave lost everything,
+Dialogue: 0,0:15:48.45,0:15:50.95,Default,,0,0,0,,but we still have our worker bee spirit.
+Dialogue: 0,0:15:50.95,0:15:53.66,Default,,0,0,0,,From now on,\NI will depend on myself.
+Dialogue: 0,0:15:53.66,0:15:55.62,Default,,0,0,0,,Sun Rong family's spiritual vein.
+Dialogue: 0,0:15:55.62,0:15:57.66,Default,,0,0,0,,Give it back.
+Dialogue: 0,0:16:12.29,0:16:13.75,Default,,0,0,0,,Oh no. It's going to collapse.
+Dialogue: 0,0:16:22.87,0:16:24.87,Default,,0,0,0,,{\an8}"Asset Transfer Agreement"
+Dialogue: 0,0:16:25.04,0:16:28.54,Default,,0,0,0,,Now let's have the two parties\Npress their bloodborne fingerprints.
+Dialogue: 0,0:16:32.29,0:16:33.33,Default,,0,0,0,,That's the right thing to do.
+Dialogue: 0,0:16:52.20,0:16:56.04,Default,,0,0,0,,The waterfall of the Water\NCurtain Cave is flowing backward.
+Dialogue: 0,0:16:56.04,0:16:58.29,Default,,0,0,0,,Don't panic, everyone.
+Dialogue: 0,0:16:58.29,0:17:01.12,Default,,0,0,0,,Some minor incidents\Nhappened outside.
+Dialogue: 0,0:17:01.12,0:17:04.66,Default,,0,0,0,,Nothing serious.\NLet's go on with the ceremony.
+Dialogue: 0,0:17:04.66,0:17:06.04,Default,,0,0,0,,Something is wrong, boss.
+Dialogue: 0,0:17:06.04,0:17:08.33,Default,,0,0,0,,Tang's Finance has triggered the\Ncircuit breaker on the stock market.
+Dialogue: 0,0:17:09.54,0:17:11.20,Default,,0,0,0,,What?
+Dialogue: 0,0:17:11.20,0:17:13.41,Default,,0,0,0,,Great news, madam.
+Dialogue: 0,0:17:13.41,0:17:16.70,Default,,0,0,0,,The Flower Fruit Water Curtain\Nis rebounding on the stock market.
+Dialogue: 0,0:17:18.04,0:17:19.37,Default,,0,0,0,,Mr. Tang,
+Dialogue: 0,0:17:19.37,0:17:22.54,Default,,0,0,0,,we found Tang's Enterprise\Nin collusion with the demon world.
+Dialogue: 0,0:17:22.54,0:17:25.41,Default,,0,0,0,,We have frozen the suspicious capital.
+Dialogue: 0,0:17:25.41,0:17:27.45,Default,,0,0,0,,{\an8}"Investigation Warrant\NSeven-Star Squad\N(Sever-Star Internet Information Center)"
+Dialogue: 0,0:17:25.41,0:17:27.45,Default,,0,0,0,,Would you gentlemen come with us, please?
+Dialogue: 0,0:17:29.04,0:17:30.91,Default,,0,0,0,,It can't be.
+Dialogue: 0,0:17:32.25,0:17:34.62,Default,,0,0,0,,The Sun family's spiritual\Nvein will be revived.
+Dialogue: 0,0:17:36.04,0:17:37.54,Default,,0,0,0,,Where is Wang Ling?
+Dialogue: 0,0:17:37.54,0:17:40.29,Default,,0,0,0,,You were crazy, madam.
+Dialogue: 0,0:17:40.29,0:17:42.83,Default,,0,0,0,,--Why did you do that?\N--It's all over, madam.
+Dialogue: 0,0:17:42.83,0:17:44.29,Default,,0,0,0,,It's all over.
+
